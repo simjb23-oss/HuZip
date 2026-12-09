@@ -42,6 +42,8 @@ public class ZipApp : Application
         string verb = args.Length > 0 ? args[0] : "";
         try
         {
+            if (verb == "/register") { ShellReg.RegisterAssoc(); ShellReg.RegisterMenu(); if (args.Length < 2 || args[1] != "/quiet") ShellReg.OpenDefaultAppsSettings(); return; }
+            if (verb == "/unregister") { ShellReg.UnregisterAssoc(); ShellReg.UnregisterMenu(); return; }
             if ((verb == "c" || verb == "x" || verb == "xh") && args.Length > 1)
             {
                 List<string> paths = ShellReg.Gather(verb, args[1]);
