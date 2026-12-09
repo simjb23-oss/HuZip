@@ -44,6 +44,8 @@ public class ExtractOptions
     public bool Scan;
     public string ScanNote = "";
     public string FinalDir = "";
+    public bool NameFolder;   // 풀 곳 아래에 「압축 파일 이름」 폴더를 만들어 푼다
+    public bool DeleteAfter;  // 전체 풀기에 성공하면 압축 파일을 휴지통으로
 }
 
 public static class Ops
@@ -196,6 +198,7 @@ public static class Ops
             o.ScanNote = singleDir ? Path.Combine(dest, tops.First()) : finalDir;
         }
         else o.ScanNote = "";
+        if (o.NameFolder) { finalDir = Unique(Path.Combine(dest, BaseName(arc))); o.ScanNote = finalDir; }
         try { Directory.CreateDirectory(finalDir); } catch (Exception ex) { return "폴더를 만들 수 없습니다: " + ex.Message; }
         o.FinalDir = finalDir;
 
@@ -232,7 +235,7 @@ public static class Ops
                         try { File.Delete(tarFile); } catch { }
                     }
                 }
-                return null;
+                return AfterOk(arc, sel, o);
             }
             if (r.NeedPassword && askPwd != null)
             {
@@ -243,6 +246,16 @@ public static class Ops
             return ErrorSummary(r);
         }
         return "암호가 맞지 않습니다.";
+    }
+
+    static string AfterOk(string arc, List<ArcEntry> sel, ExtractOptions o)
+    {
+        if (o.DeleteAfter && sel == null)
+        {
+            try { Microsoft.VisualBasic.FileIO.FileSystem.DeleteFile(arc, Microsoft.VisualBasic.FileIO.UIOption.OnlyErrorDialogs, Microsoft.VisualBasic.FileIO.RecycleOption.SendToRecycleBin); }
+            catch { }
+        }
+        return null;
     }
 
     // 화면이 없는 모드에서도 쓰도록 바깥에서 꽂는다(경고를 사용자에게 묻는 함수).

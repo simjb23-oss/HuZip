@@ -194,23 +194,128 @@ public static class Dlg
     }
 
     // ───────── 풀기 ─────────
+    static void LoadFolderNode(TreeViewItem t)
+    {
+        if (t.Items.Count != 1 || !(t.Items[0] is string)) return;
+        t.Items.Clear();
+        try
+        {
+            foreach (string d in Directory.GetDirectories((string)t.Tag).OrderBy(x => x, StringComparer.CurrentCultureIgnoreCase))
+            {
+                try { if ((File.GetAttributes(d) & (FileAttributes.Hidden | FileAttributes.System)) != 0) continue; } catch { continue; }
+                t.Items.Add(FolderNode(Path.GetFileName(d), d));
+            }
+        }
+        catch { }
+    }
+
+    static TreeViewItem FolderNode(string label, string path)
+    {
+        TreeViewItem t = new TreeViewItem(); t.Header = label; t.Tag = path; t.Items.Add("…");
+        t.Expanded += delegate { LoadFolderNode(t); };
+        return t;
+    }
+
+    static TreeViewItem FindChild(TreeViewItem t, string path)
+    {
+        foreach (object o in t.Items)
+        {
+            TreeViewItem c = o as TreeViewItem;
+            if (c != null && string.Equals((string)c.Tag, path, StringComparison.OrdinalIgnoreCase)) return c;
+        }
+        return null;
+    }
+
+    // 폴더 트리에서 path 를 찾아 펼치고 고른다
+    static void SelectFolder(TreeView tree, string path)
+    {
+        try
+        {
+            string full = Path.GetFullPath(path).TrimEnd('\\');
+            string rootName = Path.GetPathRoot(Path.GetFullPath(path)).TrimEnd('\\');
+            TreeViewItem cur = null;
+            foreach (object o in tree.Items)
+            {
+                TreeViewItem r = o as TreeViewItem;
+                if (r != null && string.Equals(((string)r.Tag).TrimEnd('\\'), rootName, StringComparison.OrdinalIgnoreCase)) cur = r;
+            }
+            if (cur == null) return;
+            string acc = rootName;
+            foreach (string part in full.Substring(rootName.Length).Split(new char[] { '\\' }, StringSplitOptions.RemoveEmptyEntries))
+            {
+                LoadFolderNode(cur); cur.IsExpanded = true;
+                acc = acc + "\\" + part;
+                TreeViewItem next = FindChild(cur, acc);
+                if (next == null) break;
+                cur = next;
+            }
+            cur.IsSelected = true; cur.BringIntoView();
+        }
+        catch { }
+    }
+
     public static string Extract(Window owner, string archive, bool selection, string startDir, ExtractOptions o, Settings st, string knownPwd)
     {
-        Window w = UI.Dialog(owner, "압축 풀기", 520);
+        bool remember = st.Bool("ex.remember", false);
+        if (remember)
+        {
+            o.NameFolder = st.Bool("ex.name", false); o.DeleteAfter = st.Bool("ex.del", false);
+            string saved = st.Get("ex.dest", ""); if (saved.Length > 0 && Directory.Exists(saved)) startDir = saved;
+        }
+        Window w = UI.Dialog(owner, "압축 풀 폴더 선택", 600);
         StackPanel root = new StackPanel(); root.Margin = new Thickness(18);
-        TextBlock head = UI.Txt("압축 풀기", 19, "Text", FontWeights.Bold); head.Margin = new Thickness(0, 0, 0, 4);
+        TextBlock head = UI.Txt("압축 풀 폴더 선택", 19, "Text", FontWeights.Bold); head.Margin = new Thickness(0, 0, 0, 4);
         root.Children.Add(head);
-        TextBlock sub = UI.Txt(Path.GetFileName(archive) + (selection ? "  ·  선택한 항목만" : ""), 12, "Sub", null); sub.Margin = new Thickness(0, 0, 0, 12);
+        TextBlock sub = UI.Txt(Path.GetFileName(archive) + (selection ? "  ·  선택한 항목만" : "  ·  전체 파일"), 12, "Sub", null); sub.Margin = new Thickness(0, 0, 0, 12);
         root.Children.Add(sub);
 
         TextBox dest = new TextBox(); dest.Text = startDir;
         Grid g = new Grid(); g.ColumnDefinitions.Add(new ColumnDefinition()); g.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
         Button br = UI.Btn("찾아보기", "Sec", delegate { string f = PickFolder(dest.Text); if (f != null) dest.Text = f; });
         Grid.SetColumn(br, 1); g.Children.Add(dest); g.Children.Add(br);
-        StackPanel p1 = new StackPanel(); p1.Children.Add(Label("풀 곳")); p1.Children.Add(g);
-        CheckBox smart = new CheckBox(); smart.Content = "알아서 폴더 만들기 (여러 파일이면 압축 이름의 새 폴더에)"; smart.IsChecked = o.SmartFolder; smart.Margin = new Thickness(0, 10, 0, 0);
-        smart.IsEnabled = !selection;
-        p1.Children.Add(smart);
+        StackPanel p1 = new StackPanel(); p1.Children.Add(Label("대상 폴더")); p1.Children.Add(g);
+
+        TreeView tree = new TreeView(); tree.Height = 190; tree.Margin = new Thickness(0, 8, 0, 0);
+        string[] quickNames = { "바탕 화면", "문서", "다운로드" };
+        string[] quickPaths = { Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads") };
+        for (int i = 0; i < quickNames.Length; i++) if (Directory.Exists(quickPaths[i])) tree.Items.Add(FolderNode(quickNames[i], quickPaths[i]));
+        foreach (DriveInfo di in DriveInfo.GetDrives())
+        {
+            try { if (di.IsReady && di.DriveType != DriveType.CDRom) tree.Items.Add(FolderNode(di.Name.TrimEnd('\\') + "  (" + (string.IsNullOrEmpty(di.VolumeLabel) ? "로컬 디스크" : di.VolumeLabel) + ")", di.Name)); } catch { }
+        }
+        bool fromTree = false;
+        tree.SelectedItemChanged += delegate
+        {
+            TreeViewItem t = tree.SelectedItem as TreeViewItem;
+            if (t != null) { fromTree = true; dest.Text = (string)t.Tag; fromTree = false; }
+        };
+        dest.LostFocus += delegate { if (!fromTree && Directory.Exists(dest.Text.Trim())) SelectFolder(tree, dest.Text.Trim()); };
+        p1.Children.Add(tree);
+
+        Button nf = UI.Btn("새 폴더", "Sec", delegate
+        {
+            string baseDir = dest.Text.Trim();
+            if (!Directory.Exists(baseDir)) { UI.Info(w, "새 폴더", "먼저 폴더를 골라 주세요."); return; }
+            string nm = UI.Prompt(w, "새 폴더", "만들 폴더 이름 (" + baseDir + " 아래)", false);
+            if (string.IsNullOrWhiteSpace(nm)) return;
+            if (nm.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0) { UI.Info(w, "새 폴더", "이름에 쓸 수 없는 글자가 있습니다."); return; }
+            string np = Path.Combine(baseDir, nm.Trim());
+            try { Directory.CreateDirectory(np); } catch (Exception ex) { UI.Info(w, "새 폴더", "만들 수 없습니다: " + ex.Message); return; }
+            TreeViewItem sel = tree.SelectedItem as TreeViewItem;
+            if (sel != null) { sel.Items.Clear(); sel.Items.Add("…"); LoadFolderNode(sel); sel.IsExpanded = true; }
+            SelectFolder(tree, np);
+        });
+        nf.Margin = new Thickness(0, 8, 0, 0); nf.HorizontalAlignment = HorizontalAlignment.Left;
+        p1.Children.Add(nf);
+
+        CheckBox nameF = new CheckBox(); nameF.Content = "대상 폴더의 하위에 「" + Ops.BaseName(archive) + "」 폴더를 만들어 풀기"; nameF.IsChecked = o.NameFolder; nameF.Margin = new Thickness(0, 10, 0, 0);
+        CheckBox smart = new CheckBox(); smart.Content = "알아서 폴더 만들기 (여러 파일이면 압축 이름의 새 폴더에)"; smart.IsChecked = o.SmartFolder; smart.Margin = new Thickness(0, 6, 0, 0);
+        smart.IsEnabled = !selection && nameF.IsChecked != true;
+        nameF.Click += delegate { smart.IsEnabled = !selection && nameF.IsChecked != true; };
+        CheckBox del = new CheckBox(); del.Content = "전체 풀기에 성공하면 압축 파일 삭제 (휴지통으로)"; del.IsChecked = o.DeleteAfter; del.Margin = new Thickness(0, 6, 0, 0);
+        del.IsEnabled = !selection;
+        CheckBox rem = new CheckBox(); rem.Content = "설정 기억"; rem.IsChecked = remember; rem.Margin = new Thickness(0, 6, 0, 0);
+        p1.Children.Add(nameF); p1.Children.Add(smart); p1.Children.Add(del); p1.Children.Add(rem);
         root.Children.Add(UI.Card(p1));
 
         StackPanel p2 = new StackPanel(); p2.Children.Add(Label("같은 이름의 파일이 있으면"));
@@ -228,18 +333,23 @@ public static class Dlg
         root.Children.Add(UI.Card(p3));
 
         string result = null;
-        Button go = UI.Btn("풀기", "Pri", null);
+        Button go = UI.Btn("확인", "Pri", null);
         go.Click += delegate
         {
             if (dest.Text.Trim().Length == 0) return;
             o.Overwrite = ow; o.SmartFolder = smart.IsChecked == true; o.OpenAfter = open.IsChecked == true; o.Scan = scan.IsChecked == true;
+            o.NameFolder = nameF.IsChecked == true; o.DeleteAfter = del.IsChecked == true && !selection;
             o.Password = pb.Password; st.Set("scan", o.Scan);
+            st.Set("ex.remember", rem.IsChecked == true);
+            if (rem.IsChecked == true) { st.Set("ex.name", o.NameFolder); st.Set("ex.del", o.DeleteAfter); st.Set("ex.dest", dest.Text.Trim()); }
             result = dest.Text.Trim(); w.Close();
         };
         StackPanel bar = UI.Row(UI.Btn("취소", "Sec", delegate { w.Close(); }), go);
         bar.HorizontalAlignment = HorizontalAlignment.Right;
         root.Children.Add(bar);
-        w.Content = root;
+        ScrollViewer sv = new ScrollViewer(); sv.VerticalScrollBarVisibility = ScrollBarVisibility.Auto; sv.Content = root;
+        w.Content = sv; w.MaxHeight = SystemParameters.WorkArea.Height - 40;
+        w.Loaded += delegate { SelectFolder(tree, startDir); };
         w.ShowDialog();
         return result;
     }
