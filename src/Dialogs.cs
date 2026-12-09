@@ -18,7 +18,7 @@ public static class Dlg
     {
         using (WF.FolderBrowserDialog d = new WF.FolderBrowserDialog())
         {
-            d.Description = "폴더를 고르세요";
+            d.Description = L.T("폴더를 고르세요");
             if (!string.IsNullOrEmpty(start) && Directory.Exists(start)) d.SelectedPath = start;
             return d.ShowDialog() == WF.DialogResult.OK ? d.SelectedPath : null;
         }
@@ -366,6 +366,10 @@ public static class Dlg
         CheckBox dark = new CheckBox(); dark.Content = "어두운 화면"; dark.IsChecked = st.Bool("dark", false);
         dark.Click += delegate { st.Set("dark", dark.IsChecked == true); themeChanged(dark.IsChecked == true); };
         a.Children.Add(dark);
+        a.Children.Add(Label("언어 / Language"));
+        a.Children.Add(UI.Chips("lang", new string[] { "자동", "한국어", "English", "中文" }, new string[] { "auto", "ko", "en", "zh" },
+            Array.IndexOf(new string[] { "auto", "ko", "en", "zh" }, st.Get("lang", "auto")) < 0 ? 0 : Array.IndexOf(new string[] { "auto", "ko", "en", "zh" }, st.Get("lang", "auto")),
+            delegate(string v) { if (st.Get("lang", "auto") != v) { st.Set("lang", v); UI.Info(w, "언어", "언어를 바꾸면 휴압축을 다시 열 때 적용됩니다."); } }));
         root.Children.Add(UI.Card(a));
 
         StackPanel b = new StackPanel(); b.Children.Add(Label("기본 프로그램 · 탐색기"));

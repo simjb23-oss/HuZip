@@ -29,6 +29,7 @@ public class ZipApp : Application
         ZipApp app = new ZipApp();
         app.ShutdownMode = ShutdownMode.OnExplicitShutdown;
         Settings st = new Settings();
+        L.Init(st.Get("lang", "auto")); L.Start();
         Theme.Init(st.Bool("dark", false));
         Ops.SoftConfirm = delegate(string msg)
         {
@@ -36,7 +37,7 @@ public class ZipApp : Application
         };
         if (!Seven.Exists)
         {
-            MessageBox.Show("압축 엔진(engine\\7z.exe, 7z.dll)을 찾지 못했습니다. 휴압축 폴더째로 복사했는지 확인해 주세요.", "휴압축", MessageBoxButton.OK, MessageBoxImage.Error);
+            L.Show("압축 엔진(engine\\7z.exe, 7z.dll)을 찾지 못했습니다. 휴압축 폴더째로 복사했는지 확인해 주세요.", "휴압축", MessageBoxButton.OK, MessageBoxImage.Error);
             return;
         }
         string verb = args.Length > 0 ? args[0] : "";
@@ -494,7 +495,7 @@ public partial class ZipWindow : Window
     {
         if (busy) return;
         Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog();
-        d.Filter = "압축 파일|*.zip;*.7z;*.rar;*.tar;*.gz;*.tgz;*.bz2;*.tbz2;*.xz;*.txz;*.zst;*.iso;*.cab;*.wim;*.lzh;*.arj;*.z;*.lzma;*.cpio;*.rpm;*.deb;*.001;*.jar;*.vhd|모든 파일|*.*";
+        d.Filter = L.T("압축 파일|*.zip;*.7z;*.rar;*.tar;*.gz;*.tgz;*.bz2;*.tbz2;*.xz;*.txz;*.zst;*.iso;*.cab;*.wim;*.lzh;*.arj;*.z;*.lzma;*.cpio;*.rpm;*.deb;*.001;*.jar;*.vhd|모든 파일|*.*");
         if (d.ShowDialog() == true) OpenArchive(d.FileName, "");
     }
 
@@ -782,7 +783,7 @@ public partial class ZipWindow : Window
     {
         if (busy) return;
         Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog();
-        d.Multiselect = true; d.Title = "압축할 파일을 고르세요 (폴더는 다음 창에서 추가)";
+        d.Multiselect = true; d.Title = L.T("압축할 파일을 고르세요 (폴더는 다음 창에서 추가)");
         d.CheckFileExists = true;
         List<string> items = new List<string>();
         if (d.ShowDialog() == true) items.AddRange(d.FileNames);
@@ -814,7 +815,7 @@ public partial class ZipWindow : Window
     void DoAdd()
     {
         if (busy || !CanWrite) return;
-        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Multiselect = true; d.Title = "압축 파일에 넣을 파일";
+        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Multiselect = true; d.Title = L.T("압축 파일에 넣을 파일");
         if (d.ShowDialog() != true) return;
         AddItems(d.FileNames.ToList());
     }

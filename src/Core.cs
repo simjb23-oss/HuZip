@@ -279,7 +279,7 @@ public static class ShellReg
     {
         using (RegistryKey k = Registry.CurrentUser.CreateSubKey(key))
         {
-            k.SetValue("MUIVerb", label);
+            k.SetValue("MUIVerb", L.T(label));
             k.SetValue("Icon", "\"" + Exe + "\",0");
         }
         using (RegistryKey c = Registry.CurrentUser.CreateSubKey(key + "\\command"))

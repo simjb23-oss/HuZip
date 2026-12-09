@@ -23,7 +23,7 @@ public partial class ZipWindow
 
     string PickFile(string title)
     {
-        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Title = title; d.Filter = "모든 파일|*.*";
+        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Title = title; d.Filter = L.T("모든 파일|*.*");
         return d.ShowDialog() == true ? d.FileName : null;
     }
 
@@ -93,7 +93,7 @@ public partial class ZipWindow
     void DoBatch()
     {
         if (busy) return;
-        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Multiselect = true; d.Title = "한꺼번에 풀 압축 파일들";
+        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Multiselect = true; d.Title = L.T("한꺼번에 풀 압축 파일들");
         if (d.ShowDialog() != true) return;
         string[] files = d.FileNames;
         BeginBusy("일괄 풀기…");
@@ -125,7 +125,7 @@ public partial class ZipWindow
     void DoJoin()
     {
         if (busy) return;
-        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Title = "첫 조각(.001)을 고르세요"; d.Filter = "분할 파일 첫 조각|*.001";
+        Microsoft.Win32.OpenFileDialog d = new Microsoft.Win32.OpenFileDialog(); d.Title = L.T("첫 조각(.001)을 고르세요"); d.Filter = L.T("분할 파일 첫 조각|*.001");
         if (d.ShowDialog() != true) return;
         string first = d.FileName;
         string outFile = Ops.Unique(first.Substring(0, first.Length - 4));

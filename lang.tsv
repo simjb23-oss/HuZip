@@ -1,0 +1,376 @@
+HuView 휴뷰§HuView§休看图 HuView
+휴뷰 HuView§HuView§休看图 HuView
+ - 휴뷰§ - HuView§ - 休看图
+ - 휴뷰 3D§ - HuView 3D§ - 休看图 3D
+휴뷰 3D§HuView 3D§休看图 3D
+사진을 여기로 끌어다 놓거나 Ctrl+O 로 여세요§Drop a photo here or press Ctrl+O to open one§将图片拖到此处，或按 Ctrl+O 打开
+해상도 바꿔 저장...§Resize and save...§调整分辨率并保存...
+형식(JPG/PNG/BMP) 바꿔 저장...§Convert format (JPG/PNG/BMP) and save...§转换格式（JPG/PNG/BMP）并保存...
+새 파일로 저장...  (Ctrl+S)§Save as new file...  (Ctrl+S)§另存为新文件...  (Ctrl+S)
+영역 선택 → 자르기 · 모자이크  (X)§Select area → Crop · Mosaic  (X)§选择区域 → 裁剪 · 马赛克  (X)
+오른쪽으로 회전  (R)§Rotate right  (R)§向右旋转  (R)
+되돌리기  (Ctrl+Z)§Undo  (Ctrl+Z)§撤销  (Ctrl+Z)
+사진 복사  (Ctrl+C)§Copy photo  (Ctrl+C)§复制图片  (Ctrl+C)
+사진을 복사했습니다§Photo copied§已复制图片
+탐색기에서 보기  (E)§Show in Explorer  (E)§在资源管理器中显示  (E)
+정보 보기  (I)§Info  (I)§查看信息  (I)
+열 수 있는 사진이 없습니다§No photo can be opened§没有可打开的图片
+열기 실패: §Failed to open: §打开失败：
+열 수 없는 형식이거나 손상된 파일입니다: §Unsupported format or damaged file: §格式不受支持或文件已损坏：
+경로를 복사했습니다§Path copied§已复制路径
+사진을 복사했습니다 (메일·메신저에 Ctrl+V)§Photo copied (paste with Ctrl+V into mail or messenger)§已复制图片（可在邮件、聊天软件中按 Ctrl+V 粘贴）
+비교하려면 같은 폴더에 사진이 2장 이상 있어야 합니다§You need at least 2 photos in the same folder to compare§要对比，同一文件夹中至少需要 2 张图片
+오른쪽 창에 다음 사진을 띄웠습니다 (양쪽 창에서 각각 ←/→ 로 넘기며 비교)§Opened the next photo in the right window (use ←/→ in each window to compare)§已在右侧窗口打开下一张图片（在两个窗口中分别用 ←/→ 翻页对比）
+되돌릴 내용이 없습니다§Nothing to undo§没有可撤销的内容
+되돌렸습니다§Undone§已撤销
+자르기 완료 — Ctrl+S 로 새 파일에 저장 · Ctrl+Z 되돌리기§Crop done — Ctrl+S to save as a new file · Ctrl+Z to undo§裁剪完成 — Ctrl+S 另存为新文件 · Ctrl+Z 撤销
+모자이크 적용 — Ctrl+S 로 새 파일에 저장 · Ctrl+Z 되돌리기§Mosaic applied — Ctrl+S to save as a new file · Ctrl+Z to undo§已应用马赛克 — Ctrl+S 另存为新文件 · Ctrl+Z 撤销
+긴 변을 몇 픽셀로 줄일까요? (현재 §Reduce the long side to how many pixels? (now §将长边缩小到多少像素？（当前
+크기 줄이기§Reduce size§缩小尺寸
+지금보다 작은 값만 됩니다§Only values smaller than the current size are allowed§只能输入比当前更小的值
+크기를 줄였습니다 — Ctrl+S 로 새 파일에 저장§Size reduced — Ctrl+S to save as a new file§已缩小尺寸 — Ctrl+S 另存为新文件
+_수정§_edited§_已编辑
+원본 파일에는 덮어쓸 수 없습니다. 다른 이름으로 저장하세요§The original file cannot be overwritten. Save under a different name§不能覆盖原文件，请另存为其他名称
+저장했습니다 (위치·기기 정보 제외): §Saved (location and device info removed): §已保存（已去除位置和设备信息）：
+저장 실패: §Save failed: §保存失败：
+등록 실패: §Registration failed: §注册失败：
+휴뷰의 기본 프로그램 등록을 해제합니다. 계속할까요?§This removes HuView as a default program. Continue?§将取消休看图的默认程序注册。要继续吗？
+등록 해제§Unregister§取消注册
+등록을 해제했습니다§Unregistered§已取消注册
+해제 실패: §Unregister failed: §取消失败：
+사진|§Photos|§图片|
+|모든 파일|*.*§|All files|*.*§|所有文件|*.*
+슬라이드쇼 중지§Stop slideshow§停止幻灯片
+슬라이드쇼 시작 (3초, Esc 또는 S 로 중지)§Start slideshow (3 s, stop with Esc or S)§开始幻灯片（3 秒，按 Esc 或 S 停止）
+삭제 실패: §Delete failed: §删除失败：
+휴뷰 HuView  |  사진을 끌어다 놓거나 Ctrl+O  |  기본 뷰어 설정: Ctrl+D§HuView  |  Drop a photo or press Ctrl+O  |  Set as default viewer: Ctrl+D§休看图 HuView  |  拖入图片或按 Ctrl+O  |  设为默认查看器：Ctrl+D
+    ▶ 슬라이드쇼§    ▶ Slideshow§    ▶ 幻灯片
+ 픽셀   § pixels   § 像素
+수정일 §Modified §修改日期
+촬영일 §Taken §拍摄日期
+카메라 §Camera §相机
+휴뷰 HuView  |  STL§HuView 3D  |  STL§休看图 3D  |  STL
+휴뷰 3D  |  STL 파일을 끌어다 놓으세요  |  왼쪽 드래그 회전 · 오른쪽 드래그 이동 · 휠 확대 · W 와이어 · 0 처음 시점§HuView 3D  |  Drop an STL file here  |  Left-drag rotate · Right-drag move · Wheel zoom · W wireframe · 0 reset view§休看图 3D  |  拖入 STL 文件  |  左键拖动旋转 · 右键拖动平移 · 滚轮缩放 · W 线框 · 0 重置视角
+지원하지 않는 형식입니다: §Unsupported format: §不支持的格式：
+STEP 변환 중... (큰 파일은 수십 초 걸릴 수 있습니다)§Converting STEP... (large files can take tens of seconds)§正在转换 STEP...（大文件可能需要几十秒）
+변환 시간이 너무 오래 걸립니다(3분 초과)§Conversion is taking too long (over 3 minutes)§转换耗时过长（超过 3 分钟）
+변환 실패: §Conversion failed: §转换失败：
+    삼각형 §    Triangles §    三角形
+    크기 §    Size §    尺寸
+    (왼쪽 회전 · 오른쪽 이동 · 휠 확대 · W 와이어 · 0 처음 시점)§    (left rotate · right move · wheel zoom · W wireframe · 0 reset view)§    （左键旋转 · 右键平移 · 滚轮缩放 · W 线框 · 0 重置视角）
+삼각형이 없는 파일입니다§This file has no triangles§此文件没有三角形
+착즙의 기준, 휴롬 원액기 — 통째로 천천히 눌러 짜서 영양은 그대로§The juicing standard, Hurom slow juicer — pressed whole and slowly, nutrition intact§榨汁的标准，Hurom 慢速榨汁机 — 整颗慢速压榨，营养不流失
+매일 아침 한 잔의 건강, 휴롬 슬로우 주서§A glass of health every morning, Hurom Slow Juicer§每天早晨一杯健康，Hurom 慢速榨汁机
+세척은 쉽게, 맛은 진하게 — 휴롬 이지 원액기§Easy to clean, rich in taste — Hurom Easy Juicer§清洗轻松，味道浓郁 — Hurom 易洗榨汁机
+과일 · 채소 그대로, 휴롬과 함께하는 건강한 하루§Fruits and vegetables as they are — a healthy day with Hurom§保留水果和蔬菜的原味，与 Hurom 一起度过健康的一天
+휴롬 공식 홈페이지 열기§Open the Hurom official website§打开 Hurom 官方网站
+휴롬 공식몰 바로가기 →§Go to the Hurom official store →§前往 Hurom 官方商城 →
+휴압축 압축 파일§HuZip archives§休压缩 压缩文件
+폴더를 고르세요§Choose a folder§请选择文件夹
+새 압축 만들기§Create new archive§新建压缩文件
+개 항목  ·  § items  ·  §个项目  ·
+ 외§ etc.§ 等
+파일 추가§Add files§添加文件
+폴더 추가§Add folder§添加文件夹
+비우기§Clear§清空
+압축할 것§To compress§要压缩的内容
+자동 풀기 EXE로 만들기 (받는 사람이 프로그램 없이 실행해 풀기, 7z)§Make a self-extracting EXE (the recipient can extract it without a program, 7z)§制作自解压 EXE（收件人无需程序即可运行解压，7z）
+형식§Format§格式
+파일 이름까지 암호로 숨기기 (7z)§Hide file names with the password too (7z)§连文件名也用密码隐藏 (7z)
+AES-256 (안전, 권장)§AES-256 (secure, recommended)§AES-256（安全，推荐）
+ZipCrypto (윈도우 탐색기 호환, 약함)§ZipCrypto (compatible with Windows Explorer, weak)§ZipCrypto（兼容 Windows 资源管理器，强度较弱）
+압축 정도§Compression level§压缩级别
+저장만§Store only§仅存储
+빠름§Fast§快速
+보통§Normal§标准
+높음§High§较高
+최대§Maximum§最大
+암호 (ZIP · 7z)§Password (ZIP · 7z)§密码 (ZIP · 7z)
+왼쪽에 암호, 오른쪽에 한 번 더 입력합니다. 비워 두면 암호 없이 만듭니다. 잃어버리면 복구할 수 없어요.§Enter the password on the left and again on the right. Leave blank for no password. If you lose it, it cannot be recovered.§左边输入密码，右边再输入一次。留空则不设密码。密码丢失后无法找回。
+나누어 저장 (메일 첨부 · USB용)§Split into parts (for mail attachments · USB)§分卷保存（用于邮件附件 · U 盘）
+나누지 않음§Do not split§不分卷
+사진 크기 줄여서 묶기 (JPG · PNG, 원본은 그대로)§Shrink photos when packing (JPG · PNG, originals untouched)§缩小图片后再打包（JPG · PNG，原图不变）
+줄이지 않음§Do not shrink§不缩小
+긴 변 2560§Long side 2560§长边 2560
+뺄 파일 (공백으로 구분, 예: *.tmp *.log)§Files to exclude (separate with spaces, e.g. *.tmp *.log)§要排除的文件（用空格分隔，例如 *.tmp *.log）
+저장할 곳과 이름§Save location and name§保存位置和名称
+찾아보기§Browse§浏览
+압축하기§Compress§压缩
+압축할 파일을 넣어 주세요.§Please add files to compress.§请添加要压缩的文件。
+암호 두 칸이 서로 다릅니다.§The two password fields do not match.§两次输入的密码不一致。
+저장할 이름을 적어 주세요.§Please enter a name to save as.§请输入保存的名称。
+ZIP 암호에는 한글을 쓸 수 없어요(영문·숫자·기호만). 한글 암호는 7z 형식으로.§ZIP passwords cannot contain Korean (letters, digits, symbols only). Use 7z for Korean passwords.§ZIP 密码不能使用韩文（仅限英文、数字、符号）。韩文密码请使用 7z 格式。
+취소§Cancel§取消
+압축 풀 폴더 선택§Choose a folder to extract to§选择解压到的文件夹
+  ·  선택한 항목만§  ·  Selected items only§  ·  仅所选项目
+  ·  전체 파일§  ·  All files§  ·  全部文件
+대상 폴더§Target folder§目标文件夹
+바탕 화면§Desktop§桌面
+문서§Documents§文档
+다운로드§Downloads§下载
+로컬 디스크§Local Disk§本地磁盘
+새 폴더§New folder§新建文件夹
+먼저 폴더를 골라 주세요.§Please choose a folder first.§请先选择文件夹。
+만들 폴더 이름 (§Name of the folder to create (§要创建的文件夹名称（
+ 아래)§ inside)§ 下）
+이름에 쓸 수 없는 글자가 있습니다.§The name contains characters that are not allowed.§名称包含不允许的字符。
+만들 수 없습니다: §Could not create: §无法创建：
+대상 폴더의 하위에 「§Create a folder named 「§在目标文件夹下创建「
+」 폴더를 만들어 풀기§」 inside the target folder and extract into it§」文件夹并解压到其中
+알아서 폴더 만들기 (여러 파일이면 압축 이름의 새 폴더에)§Create a folder automatically (for multiple files, a new folder named after the archive)§自动创建文件夹（多个文件时放入以压缩包命名的新文件夹）
+전체 풀기에 성공하면 압축 파일 삭제 (휴지통으로)§Delete the archive after a successful full extraction (to Recycle Bin)§完整解压成功后删除压缩文件（移到回收站）
+설정 기억§Remember settings§记住设置
+같은 이름의 파일이 있으면§If a file with the same name exists§如果存在同名文件
+새 이름으로 (안전)§Use a new name (safe)§使用新名称（安全）
+덮어쓰기§Overwrite§覆盖
+건너뛰기§Skip§跳过
+기존 파일 이름 바꾸기§Rename the existing file§重命名现有文件
+암호 (필요할 때만)§Password (only if needed)§密码（仅在需要时）
+다 풀면 폴더 열기§Open the folder when done§解压完成后打开文件夹
+다 풀고 Windows Defender 로 검사 (보안)§Scan with Windows Defender after extracting (security)§解压后用 Windows Defender 扫描（安全）
+확인§OK§确定
+설정§Settings§设置
+화면§Display§显示
+어두운 화면§Dark mode§深色模式
+기본 프로그램 · 탐색기§Default program · Explorer§默认程序 · 资源管理器
+기본 프로그램 등록: §Default program registered: §默认程序注册：
+됨§Yes§已注册
+안 됨§No§未注册
+   ·   오른쪽 클릭 메뉴: §   ·   Right-click menu: §   ·   右键菜单：
+휴압축을 기본 프로그램으로§Set HuZip as the default program§将休压缩设为默认程序
+기본 프로그램§Default program§默认程序
+휴압축을 압축 파일 열기 프로그램으로 등록했습니다.\n\nWindows 설정 창이 열리면 .zip · .7z 등 형식에서 「휴압축」을 골라 주세요. 윈도우 정책상 마지막 선택은 사용자가 직접 눌러야 합니다.§HuZip is now registered as a program for opening archives.\n\nWhen the Windows Settings window opens, choose "HuZip" for .zip, .7z and other formats. Windows requires you to make the final choice yourself.§已将休压缩注册为打开压缩文件的程序。\n\n打开 Windows 设置窗口后，请为 .zip、.7z 等格式选择“休压缩”。按照 Windows 的规定，最后一步需要您亲自选择。
+등록 해제§Unregister§取消注册
+오른쪽 클릭 메뉴 넣기§Add right-click menu§添加右键菜单
+오른쪽 클릭 메뉴§Right-click menu§右键菜单
+넣었습니다. 윈도우 11에서는 「더 많은 옵션 표시」(Shift+F10) 안에 보입니다.§Added. On Windows 11 it appears under "Show more options" (Shift+F10).§已添加。在 Windows 11 中显示在“显示更多选项”(Shift+F10) 里。
+메뉴 빼기§Remove menu§移除菜单
+관리자 권한이 필요 없고, 이 사용자 계정에만 적용됩니다.§No administrator rights needed; applies to this user account only.§无需管理员权限，仅对此用户账户生效。
+정보§About§关于
+휴압축 HuZip 2.0  ·  압축 엔진: 7-Zip §HuZip 2.0  ·  Compression engine: 7-Zip §休压缩 HuZip 2.0  ·  压缩引擎：7-Zip
+닫기§Close§关闭
+휴압축§HuZip§休压缩
+준비 중…§Preparing…§准备中…
+HuZip 휴압축§HuZip§休压缩 HuZip
+계속 풀기§Continue extracting§继续解压
+압축하는 중…§Compressing…§正在压缩…
+취소했습니다.§Cancelled.§已取消。
+압축 실패§Compression failed§压缩失败
+압축 푸는 중…  §Extracting…  §正在解压…
+암호§Password§密码
+암호를 입력하세요.§Enter the password.§请输入密码。
+풀기 실패§Extraction failed§解压失败
+휴압축 HuZip§HuZip§休压缩 HuZip
+HuZip  ·  ZIP · 7z · RAR · TAR · ISO 외 70여 형식§HuZip  ·  ZIP · 7z · RAR · TAR · ISO and 70+ other formats§HuZip  ·  ZIP · 7z · RAR · TAR · ISO 等 70 多种格式
+밝은/어두운 화면§Light / dark mode§浅色 / 深色模式
+설정 · 기본 프로그램§Settings · Default program§设置 · 默认程序
+열기§Open§打开
+새 압축§New archive§新建压缩
+풀기§Extract§解压
+선택 풀기§Extract selected§解压所选
+추가§Add§添加
+삭제§Delete§删除
+검사§Test§检测
+미리보기§Preview§预览
+복구§Repair§修复
+도구§Tools§工具
+파일 이름 검색 (Ctrl+F)§Search file names (Ctrl+F)§搜索文件名 (Ctrl+F)
+위 폴더 (Backspace)§Up one folder (Backspace)§上一级文件夹 (Backspace)
+크기§Size§大小
+압축 후§Packed§压缩后
+비율§Ratio§比率
+수정한 날짜§Date modified§修改日期
+압축 파일을 여기로 끌어다 놓으세요§Drop an archive here§将压缩文件拖到此处
+파일이나 폴더를 놓으면 바로 새 압축을 만듭니다§Drop files or folders to create a new archive right away§拖入文件或文件夹即可立即新建压缩文件
+압축 파일 열기§Open archive§打开压缩文件
+이름§Name§名称
+선택 항목 풀기…§Extract selected items…§解压所选项目…
+여기에 바로 풀기§Extract here§解压到此处
+이름 바꾸기 (F2)§Rename (F2)§重命名 (F2)
+삭제 (Del)§Delete (Del)§删除 (Del)
+전체 선택 (Ctrl+A)§Select all (Ctrl+A)§全选 (Ctrl+A)
+준비됨§Ready§就绪
+개 선택§ selected§个已选择
+파일 § files §个文件
+개  ·  풀면 § items  ·  Extracted size §项  ·  解压后
+  ·  읽기 전용 형식§  ·  Read-only format§  ·  只读格式
+암호가 필요해요§Password required§需要密码
+이 압축 파일은 암호가 걸려 있습니다. 암호를 입력하세요.§This archive is password protected. Enter the password.§此压缩文件已设置密码，请输入密码。
+압축 파일|*.zip;*.7z;*.rar;*.tar;*.gz;*.tgz;*.bz2;*.tbz2;*.xz;*.txz;*.zst;*.iso;*.cab;*.wim;*.lzh;*.arj;*.z;*.lzma;*.cpio;*.rpm;*.deb;*.001;*.jar;*.vhd|모든 파일|*.*§Archives|*.zip;*.7z;*.rar;*.tar;*.gz;*.tgz;*.bz2;*.tbz2;*.xz;*.txz;*.zst;*.iso;*.cab;*.wim;*.lzh;*.arj;*.z;*.lzma;*.cpio;*.rpm;*.deb;*.001;*.jar;*.vhd|All files|*.*§压缩文件|*.zip;*.7z;*.rar;*.tar;*.gz;*.tgz;*.bz2;*.tbz2;*.xz;*.txz;*.zst;*.iso;*.cab;*.wim;*.lzh;*.arj;*.z;*.lzma;*.cpio;*.rpm;*.deb;*.001;*.jar;*.vhd|所有文件|*.*
+여는 중…  §Opening…  §正在打开…
+열 수 없어요§Cannot open§无法打开
+ - 휴압축§ - HuZip§ - 休压缩
+TAR 묶음 안을 보고 있어요(읽기 전용).§Viewing inside a TAR bundle (read-only).§正在查看 TAR 包内部（只读）。
+암호가 걸린 파일이 있습니다. 풀 때 암호를 묻습니다.§Some files are password protected. You will be asked for the password when extracting.§部分文件设有密码，解压时会要求输入密码。
+압축 파일을 열면 여기에 길이 보입니다§Open an archive and its path appears here§打开压缩文件后，路径会显示在这里
+풀 파일을 먼저 골라 주세요.§Please select the files to extract first.§请先选择要解压的文件。
+푸는 중…§Extracting…§正在解压…
+검사 결과: 위협 없음§Scan result: no threats§扫描结果：未发现威胁
+검사는 새 폴더에 풀 때만 합니다.§Scanning is done only when extracting into a new folder.§仅在解压到新文件夹时才会扫描。
+풀지 못했어요§Could not extract§无法解压
+다 풀었습니다.  §Extraction finished.  §解压完成。
+보안 경고§Security warning§安全警告
+압축할 파일을 고르세요 (폴더는 다음 창에서 추가)§Choose files to compress (add folders in the next window)§请选择要压缩的文件（文件夹在下一个窗口中添加）
+압축하지 못했어요§Could not compress§无法压缩
+만들었습니다: §Created: §已创建：
+압축 파일에 넣을 파일§Files to add to the archive§要添加到压缩文件的文件
+추가하는 중…§Adding…§正在添加…
+추가하지 못했어요§Could not add§无法添加
+넣었습니다 (맨 위 폴더에).§Added (to the top folder).§已添加（到最上层文件夹）。
+압축 파일에서 삭제§Delete from archive§从压缩文件中删除
+선택한 §Delete the selected §将删除所选的
+개 항목을 압축 파일 안에서 지웁니다. 되돌릴 수 없어요.§ items from inside the archive. This cannot be undone.§个项目。此操作无法撤销。
+지우는 중…§Deleting…§正在删除…
+지우지 못했어요§Could not delete§无法删除
+이름 바꾸기§Rename§重命名
+새 이름을 적어 주세요.§Enter a new name.§请输入新名称。
+이름 바꾸는 중…§Renaming…§正在重命名…
+이름을 바꾸지 못했어요§Could not rename§无法重命名
+다시 읽는 중…§Reloading…§正在重新读取…
+다시 읽지 못했어요§Could not reload§无法重新读取
+검사하는 중…§Testing…§正在检测…
+검사 결과§Test result§检测结果
+이상이 없습니다. 모든 파일이 온전합니다.§No problems found. All files are intact.§未发现问题，所有文件完好。
+파일: §File: §文件：
+형식: §Format: §格式：
+방식: §Method: §方式：
+솔리드: §Solid: §固实：
+블록: §Blocks: §块：
+분할 압축: §Split archive: §分卷压缩：
+압축 파일 크기: §Archive size: §压缩文件大小：
+풀면: §Extracted size: §解压后：
+% 줄어듦)§% smaller)§% 压缩率)
+개 · 폴더 § files · folders §个文件 · 文件夹
+개§§个
+암호: §Password: §密码：
+있음§Yes§有
+없음§None§无
+주석: §Comment: §注释：
+선택한 파일 CRC: §Selected file CRC: §所选文件 CRC：
+쓰기(추가·삭제): §Writable (add · delete): §可写入（添加 · 删除）：
+가능§Possible§可以
+불가(읽기 전용 형식)§Not possible (read-only format)§不可以（只读格式）
+압축 파일 정보§Archive information§压缩文件信息
+꺼내는 중…  §Extracting…  §正在提取…
+열지 못했어요§Could not open§无法打开
+열 프로그램이 없어요§No program available to open it§没有可打开它的程序
+어떻게 할까요?§What would you like to do?§您想怎么做？
+끌어다 놓은 §You dropped §拖入的
+개를 어떻게 할까요?§ item(s). What would you like to do?§个项目，要怎么处理？
+이 압축 파일을 새로 열기§Open this archive§打开此压缩文件
+지금 열린 압축 파일에 넣기§Add to the archive that is open now§添加到当前打开的压缩文件
+새 압축 파일 만들기§Create a new archive§新建压缩文件
+끌어 꺼내기§Drag out§拖出提取
+1GB 가 넘으면 「풀기」를 쓰세요.§For files over 1 GB, use "Extract".§超过 1GB 的文件请使用“解压”。
+꺼내지 못했어요§Could not extract§无法提取
+파일을 고르면 여기에 미리 보입니다.§Select a file and its preview appears here.§选择文件后，预览会显示在这里。
+폴더  ·  §Folder  ·  §文件夹  ·
+알 수 없는 오류 (코드 §Unknown error (code §未知错误（代码
+암호를 입력하지 않아 열지 못했습니다.§Could not open because no password was entered.§未输入密码，无法打开。
+암호가 맞지 않습니다.§The password is incorrect.§密码不正确。
+파일이 §There are §文件多达
+개로 너무 많습니다. 그래도 풀까요?§ files, which is a lot. Extract anyway?§个，数量过多。仍要解压吗？
+풀면 §Extracted size would be §解压后大小为
+ 입니다(압축 폭탄일 수 있어요). 그래도 풀까요?§ (this may be a zip bomb). Extract anyway?§（可能是压缩炸弹）。仍要解压吗？
+저장 공간이 모자랍니다. 필요 §Not enough disk space. Needed §存储空间不足。需要
+ / 남은 공간 § / free space § / 剩余空间
+폴더를 만들 수 없습니다: §Could not create the folder: §无法创建文件夹：
+암호를 입력하지 않아 풀지 못했습니다.§Could not extract because no password was entered.§未输入密码，无法解压。
+압축할 파일이 없습니다.§There are no files to compress.§没有要压缩的文件。
+저장할 이름이 없습니다.§There is no name to save as.§没有保存名称。
+ZIP 암호에는 한글을 쓸 수 없습니다(영문·숫자·기호만). 한글 암호는 7z 형식을 고르세요.§ZIP passwords cannot contain Korean (letters, digits, symbols only). Choose the 7z format for Korean passwords.§ZIP 密码不能使用韩文（仅限英文、数字、符号）。韩文密码请选择 7z 格式。
+저장 폴더를 만들 수 없습니다: §Could not create the save folder: §无法创建保存文件夹：
+저장 위치가 압축하려는 폴더 안입니다. 다른 곳을 고르세요.§The save location is inside the folder being compressed. Choose another place.§保存位置位于要压缩的文件夹内，请选择其他位置。
+압축 파일이 만들어지지 않았습니다.§The archive was not created.§未生成压缩文件。
+압축§Compress§压缩
+복구한 파일: §Recovered files: §已修复的文件：
+개 온전, § intact, §个完整，
+개 일부만§ partial§个部分
+살리지 못한 것: §Not recovered: §未能恢复：
+방법: §Method: §方法：
+  일부만: §  Partial: §  部分：
+  못 살림: §  Lost: §  未恢复：
+결과: §Result: §结果：
+ (암호 걸림)§ (password protected)§（有密码）
+ (지원하지 않는 방식 § (unsupported method §（不支持的方式
+엔진으로 꺼낼 수 있는 것을 꺼내는 중…§Extracting whatever the engine can…§正在用引擎提取所有可提取的内容…
+엔진이 문제없이 풂§The engine extracted it without problems§引擎正常解压
+엔진이 오류를 건너뛰며 꺼냄§The engine extracted it while skipping errors§引擎跳过错误完成提取
+ (안쪽 TAR 포함)§ (including the inner TAR)§（包含内部 TAR）
+ZIP 머리글을 직접 훑어 살리는 중…§Scanning ZIP headers directly to recover…§正在直接扫描 ZIP 头以恢复…
+ZIP 머리글 직접 복구§Direct ZIP header recovery§直接恢复 ZIP 头
+복구한 파일을 새 ZIP 으로 묶는 중…§Packing recovered files into a new ZIP…§正在将恢复的文件打包为新的 ZIP…
+_복구됨.zip§_repaired.zip§_已修复.zip
+이어 붙일 조각(.001 .002 …)을 찾지 못했습니다.§Could not find the parts to join (.001 .002 …).§找不到要合并的分卷（.001 .002 …）。
+다른 형식으로 변환 · 암호 바꾸기…§Convert to another format · change password…§转换为其他格式 · 更改密码…
+여러 압축 파일 한꺼번에 풀기…§Extract several archives at once…§批量解压多个压缩文件…
+분할 파일(.001 .002…) 하나로 합치기…§Join split files (.001 .002…) into one…§将分卷文件（.001 .002…）合并为一个…
+압축 파일 해시 보기 (CRC · MD5 · SHA)§View archive hashes (CRC · MD5 · SHA)§查看压缩文件哈希 (CRC · MD5 · SHA)
+모든 파일|*.*§All files|*.*§所有文件|*.*
+지금 열린 §Currently open §当前打开的
+복구하는 중…§Repairing…§正在修复…
+복구하지 못했어요§Could not repair§无法修复
+복구했습니다: §Repaired: §已修复：
+복구 결과§Repair result§修复结果
+변환§Convert§转换
+변환할 압축 파일을 먼저 여세요.§Open the archive you want to convert first.§请先打开要转换的压缩文件。
+변환 준비: 푸는 중…§Preparing to convert: extracting…§转换准备：正在解压…
+변환하지 못했어요§Could not convert§无法转换
+새 형식으로 묶는 중…§Packing into the new format…§正在打包为新格式…
+변환했습니다: §Converted: §已转换：
+한꺼번에 풀 압축 파일들§Archives to extract at once§要批量解压的压缩文件
+일괄 풀기…§Batch extract…§批量解压…
+일괄 풀기 끝: §Batch extraction finished: §批量解压结束：
+개 성공, § succeeded, §个成功，
+개 실패§ failed§个失败
+일괄 풀기§Batch extract§批量解压
+첫 조각(.001)을 고르세요§Choose the first part (.001)§请选择第一个分卷 (.001)
+분할 파일 첫 조각|*.001§First part of split file|*.001§分卷文件的第一个分卷|*.001
+이어 붙이는 중…§Joining…§正在合并…
+합치지 못했어요§Could not join§无法合并
+합쳤습니다: §Joined: §已合并：
+해시§Hash§哈希
+압축 파일을 먼저 여세요.§Open an archive first.§请先打开压缩文件。
+해시 계산 중…§Calculating hashes…§正在计算哈希…
+압축 파일 해시§Archive hashes§压缩文件哈希
+압축 엔진(engine\7z.exe, 7z.dll)을 찾지 못했습니다. 휴압축 폴더째로 복사했는지 확인해 주세요.§The compression engine (engine\7z.exe, 7z.dll) was not found. Make sure you copied the whole HuZip folder.§找不到压缩引擎（engine\7z.exe、7z.dll）。请确认已复制整个休压缩文件夹。
+3D 파일(STP·STEP·STL)은 추가기능 '휴뷰 3D'가 필요합니다.\n\n§3D files (STP·STEP·STL) need the add-on 'HuView 3D'.\n\n§3D 文件（STP·STEP·STL）需要附加功能“休看图 3D”。\n\n
+삭제§Delete§删除
+휴지통으로 보낼까요?§Move it to the Recycle Bin?§移到回收站吗？
+STEP(STP)를 열려면 변환 엔진 step2stl.exe 가 필요합니다.\n\n§To open STEP (STP) files the conversion engine step2stl.exe is required.\n\n§打开 STEP (STP) 需要转换引擎 step2stl.exe。\n\n
+언어§Language§语言
+자동§Auto§自动
+언어를 바꾸면 휴압축을 다시 열 때 적용됩니다.§The language change takes effect the next time you open HuZip.§更改语言后，重新打开休压缩时生效。
+언어 / Language§Language§语言
+휴압축으로 압축하기§Compress with HuZip§用休压缩压缩
+휴압축: 폴더에 풀기§HuZip: Extract to folder§休压缩：解压到文件夹
+휴압축: 여기에 풀기§HuZip: Extract here§休压缩：解压到此处
+휴롬 사내용 압축 프로그램§Hurom in-house compression program§Hurom 内部压缩程序
+예: *.tmp *.log node_modules§e.g.: *.tmp *.log node_modules§例如：*.tmp *.log node_modules
+ (GNU LGPL, engine\\License.txt)\n읽기: 7z ZIP RAR RAR5 TAR GZ BZ2 XZ ZSTD ISO CAB WIM ARJ LZH CPIO RPM DEB DMG VHD 외 70여 형식\n쓰기: ZIP 7z TAR TAR.GZ TAR.BZ2 TAR.XZ WIM, 자동 풀기 EXE\n네트워크 코드가 없으며 설정은 %APPDATA%\\HuZip 에만 저장됩니다.§ (GNU LGPL, engine\\License.txt)\nReads: 7z ZIP RAR RAR5 TAR GZ BZ2 XZ ZSTD ISO CAB WIM ARJ LZH CPIO RPM DEB DMG VHD and 70+ other formats\nWrites: ZIP 7z TAR TAR.GZ TAR.BZ2 TAR.XZ WIM, self-extracting EXE\nThere is no network code, and settings are stored only in %APPDATA%\\HuZip.§ （GNU LGPL，engine\\License.txt）\n可读取：7z ZIP RAR RAR5 TAR GZ BZ2 XZ ZSTD ISO CAB WIM ARJ LZH CPIO RPM DEB DMG VHD 等 70 多种格式\n可写入：ZIP 7z TAR TAR.GZ TAR.BZ2 TAR.XZ WIM，自解压 EXE\n没有任何网络代码，设置仅保存在 %APPDATA%\\HuZip。
+Windows Defender 검사 중…§Scanning with Windows Defender…§正在用 Windows Defender 扫描…
+⚠ Windows Defender 가 위협을 찾았습니다. 풀린 파일을 열지 마세요.§⚠ Windows Defender found a threat. Do not open the extracted files.§⚠ Windows Defender 发现了威胁，请勿打开已解压的文件。
+검사는 하지 못했습니다.§The scan could not be done.§未能完成扫描。
+문제가 있습니다.\n\n§There is a problem.\n\n§存在问题。\n\n
+압축 파일 안에 풀 폴더 밖을 가리키는 경로가 있어 풀지 않았습니다(zip-slip 공격 의심).\n§Not extracted: the archive contains a path pointing outside the target folder (possible zip-slip attack).\n§未解压：压缩文件中包含指向目标文件夹之外的路径（疑似 zip-slip 攻击）。\n
+살릴 수 있는 파일을 찾지 못했습니다.\n§No recoverable files were found.\n§未找到可恢复的文件。\n
+ 을(를) 복구할까요?\n(아니면 다음 창에서 다른 파일을 고릅니다)§ — repair it?\n(or choose another file in the next window)§ — 要修复它吗？\n（否则在下一个窗口中选择其他文件）
+이 파일 복구§Repair this file§修复此文件
+복구할 깨진 압축 파일을 고르세요§Choose the damaged archive to repair§请选择要修复的损坏压缩文件
+\n\n7z 처럼 머리글이 통째로 없는 파일은 복구할 수 없는 경우가 많습니다.§\n\nFiles whose header is missing entirely, such as 7z, often cannot be repaired.§\n\n像 7z 这样完全缺少头部的文件，通常无法修复。
+개를 풀었고 못 푼 것이 있어요.\n\n§ extracted, and some could not be extracted.\n\n§个已解压，但有些无法解压。\n\n
+\n받은 파일이 맞는지 보낸 사람이 알려 준 값과 비교하세요.§\nCompare these with the values the sender gave you to check the file is the right one.§\n请与发件人提供的值对比，确认收到的文件无误。
+사내 배포 폴더에서 HuView3D.exe 를 받아 HuView.exe 와 같은 폴더에 넣으세요.§Get HuView3D.exe from the internal distribution folder and put it in the same folder as HuView.exe.§请从内部发布文件夹获取 HuView3D.exe，放到与 HuView.exe 相同的文件夹中。
+추가기능 필요§Add-on required§需要附加功能
+  (HEIC 는 Windows 'HEIF 이미지 확장'이 필요)§  (HEIC needs the Windows 'HEIF Image Extensions')§  （HEIC 需要 Windows 的“HEIF 图像扩展”）
+선택됨 — Enter: 자르기 · M: 모자이크 · X: 선택 끝§Selected — Enter: crop · M: mosaic · X: end selection§已选择 — Enter：裁剪 · M：马赛克 · X：结束选择
+선택 모드 — 끌어서 영역 선택, Enter: 자르기, M: 모자이크, X: 끝§Selection mode — drag to select an area, Enter: crop, M: mosaic, X: end§选择模式 — 拖动选择区域，Enter：裁剪，M：马赛克，X：结束
+선택 모드 끝§Selection mode ended§选择模式结束
+휴뷰를 사진 기본 프로그램 후보로 등록합니다.\n\n§HuView will be registered as a candidate default program for photos.\n\n§将把休看图注册为图片默认程序的候选。\n\n
+\n\n이 파일을 옮기거나 지우면 연결이 끊어집니다. 고정된 폴더에 두었는지 확인하세요.\n계속할까요?§\n\nIf you move or delete this file, the link will break. Make sure it is in a permanent folder.\nContinue?§\n\n移动或删除此文件会导致关联失效，请确认它位于固定文件夹中。\n要继续吗？
+기본 뷰어 설정§Set as default viewer§设为默认查看器
+휴뷰 사진§HuView photo§休看图 图片
+휴뷰§HuView§休看图
+휴롬 사내 전용 사진 뷰어§Hurom in-house photo viewer§Hurom 内部图片查看器
+등록했습니다. 열린 Windows 설정에서 '휴뷰'를 선택하세요 (Windows 정책상 마지막 선택은 사용자가 직접 해야 합니다)§Registered. In the Windows Settings window that opened, choose 'HuView' (Windows requires you to make the final choice yourself)§已注册。请在打开的 Windows 设置中选择“休看图”（按照 Windows 的规定，最后一步需要您亲自选择）
+사내 배포 폴더에서 받아 HuView3D.exe 와 같은 폴더에 넣으세요.\n(대신 STL 로 내보낸 파일은 바로 열립니다)§Get it from the internal distribution folder and put it in the same folder as HuView3D.exe.\n(Files exported as STL open right away instead)§请从内部发布文件夹获取，放到与 HuView3D.exe 相同的文件夹中。\n（导出为 STL 的文件可直接打开）
