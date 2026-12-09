@@ -177,6 +177,10 @@ public partial class ZipWindow : Window
     {
         st = settings;
         Title = "휴압축 HuZip";
+        try {
+            using (System.Drawing.Icon ic = System.Drawing.Icon.ExtractAssociatedIcon(System.Reflection.Assembly.GetExecutingAssembly().Location))
+                Icon = System.Windows.Interop.Imaging.CreateBitmapSourceFromHIcon(ic.Handle, Int32Rect.Empty, BitmapSizeOptions.FromEmptyOptions());
+        } catch { }
         Width = 1020; Height = 680; MinWidth = 720; MinHeight = 440;
         FontFamily = new FontFamily("Malgun Gothic");
         SetResourceReference(BackgroundProperty, "Bg");
